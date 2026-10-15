@@ -142,6 +142,33 @@
     "lng": 33.14018557328867
   },
    {
+    "name": "Салон квітів «Кульбаба» знижка 5%",
+    "address": "м. Лубни, просп. Володимирський, 45А",
+    "category": "Магазин",
+    "instagram": "https://www.instagram.com/kulbaba_kvitu_lubny/",
+    "phone": "099-763-86-19",
+    "lat": 50.01762, 
+    "lng": 32.99264
+  },
+    {
+    "name": "Салон квітів «Кульбаба» знижка 5%",
+    "address": "м. Лубни, вул. Ярослава Мудрого, 48",
+    "category": "Магазин",
+    "instagram": "https://www.instagram.com/kulbaba_kvitu_lubny/",
+    "phone": "099-763-86-19",
+    "lat": 50.01452, 
+    "lng": 33.0005
+  },
+      {
+    "name": "Послуги з водопостачання знижка 10%",
+    "address": "м. Лубни",
+    "category": "Магазин",
+    "instagram": "",
+    "phone": "050-287-51-36",
+    "lat": 50.01803,
+    "lng": 32.99984
+  },
+   {
     "name": "Магазин італійського жіночого одягу GARMENT  знижка 12%",
     "address": "м. Лубни, вул. Ярослава Мудрого, 52/25",
     "instagram": "https://www.instagram.com/garment.italy/",
